@@ -1,0 +1,140 @@
+.card{
+  background: #e4e4ea;
+  border: 1px solid #2e2010;
+  border-radius: 3px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+   transition: border-color 0.2s, tranform;
+   
+}
+
+.card:hover{
+ border-color: #39702b;
+ transform: translateY(1px);
+}
+
+.card_badge{
+  position: absolute;
+  top: 12px;
+  left: 12px;
+background: #c98131;
+color: #1a1200;
+font-family: 'Commorant Garant', serif;
+font-size:700;
+letter-spacing:5px;
+text-transform: uppercase;
+padding: 3px 10px;
+border-radius: 1px;
+z-index: 1;
+
+}
+
+.card_visual{
+background: #120e96;
+height: 100px;
+display: flex;
+align-items: center;
+justify-content: center;
+border-bottom: 1px solid #131520;
+}
+
+.card_emoji{
+font-size: 64px;
+}
+
+.card_info{
+  padding: 20px 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+
+}
+
+.card_category{
+font-size: 20px;
+font-family: cursive;
+font-weight: 700;
+text-transform: uppercase;
+color: rgb(22, 2, 2);
+}
+
+.card_name{
+  font-family: 'Commorant Garant', serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #250303;
+  line-height: 1.2;
+}
+
+.card_description{
+  font-family: 'lost', sans-serif;
+  font-size: 15px;
+  color: rgb(123, 84, 84);
+  line-height: 1.6;
+  font-weight: 300;
+  /* flex: 1; */
+}
+.card_rating-row{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.card_stars{
+color: #be7e24;
+font-size: 11px;
+;letter-spacing: 1px;
+}
+
+.card_reviews{
+font-family:  'lost', sans-serif;
+font-size: 11px;
+color: #160902;
+}
+
+.card_footer{
+display: flex;
+align-items: center;
+justify-content: space-between;
+margin-top: 12px;
+padding-bottom: 16px;
+border-top: 1px solid #2e2000;  
+gap: 10px;
+}
+
+.card_price{
+font-family: 'Commorant Garant', serif;
+font-size: 24px;
+font-weight: 700;
+color: #7b4e06;
+}
+
+.card_add-btn{
+background: none;
+/* border: 1px solid #c98131; */
+box-shadow: 0px 0px 5px brown;
+border-radius: px;
+border: none;
+padding: 3px 7px ;
+font-family: 'lost', sans-serif;
+letter-spacing: 1px;
+transition: background 0.2s, color 0.2s ;
+margin-top: 5px;
+/* max-width: 100px; */
+color: #7b4e06;
+}
+
+.card_add-btn:hover{
+background: #1a1200;
+color: white;
+}
+
+.card_add-btn-added{
+  background: orangered;
+  color:  #1a1208;
+  font-weight: 600;
+}

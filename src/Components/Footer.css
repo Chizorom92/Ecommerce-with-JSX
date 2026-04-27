@@ -1,0 +1,93 @@
+.footer {
+  /* background: #1b071a; */
+   background-color: #eeeae6;
+  border-top: 1px solid #474468;
+  padding-top: 64px;
+  width: 1200px;
+  justify-content: center;
+  margin: auto;
+}
+
+.footer_inner {
+  margin: 0 auto;
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0 32px 48px;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+}
+.footer_logo {
+  background: none;
+  border: none;
+  font-family: "comorant Garrant";
+  font-size: 20px;
+  color: #160707;
+  letter-spacing: 16px;
+  display: block;
+  cursor: pointer;
+}
+
+.footer_tagline {
+  font-family: "lost", sans-serif;
+  color: #ede6e9;
+  font-size: 14px;
+  margin-bottom: 24px;
+   background-color: #3d2003;
+  font-weight: 300;
+}
+.footer_tagline_socials {
+  gap: 15px;
+}
+.footer_social {
+  font-family: "lost", sans-serif;
+  color: #8a3e3e;
+  letter-spacing: 20px;
+}
+
+.footer_col-heading {
+  font-display: "lost", sans-serif;
+  font-size: 14px;
+  letter-spacing: 3px;
+  color: #080202;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.footer_link {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  font-family: "lost", sans-serif;
+  font-size: 13px;
+  color: #110101;
+  cursor: pointer;
+  border: none;
+  padding: 5px;
+  text-align: left;
+  font-weight: 300;
+  transition: color 0.3s ease;
+   background-color: #e9d3bd;
+}
+
+.footer_link:hover {
+  color: #f2f2f6;
+}
+
+.footer_bottom {
+  border-top: 1px solid #000000;
+  padding: 2px 32px;
+  display: flex;
+  margin: 0;
+  max-width: 1200px;
+  padding: 2px 32px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer_copy {
+  text-align: center;
+  padding-bottom: 10px;
+  color: #160707;
+}

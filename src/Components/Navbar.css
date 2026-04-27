@@ -1,0 +1,109 @@
+.navbar{
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #1a1208;
+  border-bottom: 1px solid;
+}
+
+.navbar_inner{
+  max-width: 1200px;
+  margin: 0  auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  height: 64px;
+
+}
+
+
+.navbar_logo{
+  background: none;
+  border: none;
+  font-family: 'comorant Garrant';
+  font-size: 22px;
+  font-weight: 700;
+  color: #f5ede0;
+  cursor: pointer;
+  letter-spacing: 4px;
+
+}
+
+.navbar-logo-ACCENT{
+  color: #8a3e3e;
+}
+
+.navbar_links{
+  display: flex;
+  gap: 32px;
+}
+
+.navbar_link{
+  background: none;
+  border: none;
+  font-family: 'lost',sans-serif;
+  color: #f8f5f2;
+  font-size: 16px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  /* padding: 4px ; */
+  border-radius: 1px solid transparent;
+  transition:  color 0.2s ease, border-bottom 0.2s ease;
+}
+
+.navbar_link-active{
+  color: #ecdee8;
+  border-bottom: 2px solid #ac640c;
+
+}
+
+.light{
+  background-color: #f5ede0;
+  font-size: 30px;
+}
+
+.navbar_card-btn{
+display: flex;
+align-items: center;
+gap: 8px;
+background: none;
+border: 1px solid #f5ede0;
+padding: 8px 15px;
+font-family: 'lost',sans-serif;
+font-size: 13px;
+letter-spacing: 10px;
+cursor: pointer;
+position: relative;
+transition: border-color 0.3s ease;;
+
+}
+
+.navbar_cart-icon{
+font-size: 16px;
+
+
+}
+
+.navbar_card-label{
+  text-transform: uppercase;
+
+}
+
+.navbar_badge{
+position: absolute;
+top: 20px;
+right: 50px;
+/* left: px; */
+background: #fa9d6b;
+color: #1c160c;
+font-size: 13px;
+font-weight: 600;
+display: flex;
+align-items: center;
+justify-content: center;
+border-radius: 50%;
+
+width: 20px;
+height: 20px;
+}

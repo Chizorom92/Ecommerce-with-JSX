@@ -1,0 +1,123 @@
+
+
+.header {
+  background-color: #eeeae6;
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  padding: 8px 32px;
+  max-width: 100%;
+  /* margin: 10vh; */
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid #2e2010;
+}
+
+.header_overlay {
+  position: absolute;
+  inset: 0;
+  margin: 20vh;
+  /* pointer-events: none; */
+}
+
+
+.header_eyebrow{
+    font-size: 25px;
+    color: #8a3e3e;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+
+.header_title {
+    font-size: 50px;
+    font-weight: bold;
+    color: #0b0505;
+    margin: 0;
+    line-height: 1.05;
+    letter-spacing: -1px;
+    margin-bottom: 24px;
+    font-family: cursive;
+  
+  }
+  
+  .header_title em{
+    /* font-style: normal; */
+    color: #99bd09;
+  }
+
+
+  .header_sub{
+    font-size: 16px;
+    color: #670909;
+    margin-top: 20px;
+    font-family: 'lost',sans-serif;
+    margin-bottom: 40px;
+    font-weight: 300;
+    letter-spacing: 0.9px;
+  }
+
+  
+  .header_actions{
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+
+  }
+
+  .header_btn-primary{
+    background: orange;
+    border-radius: 5px;
+    /* border: 1px solid #8a3e3e; */
+    box-shadow: 0px 0px 2px rgb(11, 11, 19);
+    color: #8a3e3e;
+    padding: 14px 32px;
+    font-size: 13px;
+    cursor: pointer;
+    font-weight: 600;
+    letter-spacing: 2px;
+    font-family: 'lost',sans-serif;
+    text-transform: uppercase;
+    
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  .header_btn-secondary{
+    background: none;
+    /* border: 1px solid #3a2a18;  */
+    box-shadow: 0px 0px 2px blue;
+    color: #180606;
+    padding: 14px 32px;
+    font-size: 14px;
+    cursor: pointer;
+    font-family: 'lost',sans-serif;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+
+    
+  }
+
+  .header_deco-grid{
+    position:  absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 200px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    opacity: 0.25;
+    padding: 32px;
+  }
+
+  .header_deco-cell{
+   background: #2a1a0a;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   font-size: 32px;
+   filter: grayscale(1);
+   
+  }
